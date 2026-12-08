@@ -1,0 +1,43 @@
+[build]
+  publish = "."
+  command = "echo 'Building Gaidam Agro Allied Static Publication Edition...'"
+
+# Redirect secondary Hostinger domains and www subdomain to primary domain (gaidamagro.com)
+[[redirects]]
+  from = "https://gaidamagro.org/*"
+  to = "https://gaidamagro.com/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.gaidamagro.org/*"
+  to = "https://gaidamagro.com/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://gaidamagro.online/*"
+  to = "https://gaidamagro.com/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.gaidamagro.online/*"
+  to = "https://gaidamagro.com/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.gaidamagro.com/*"
+  to = "https://gaidamagro.com/:splat"
+  status = 301
+  force = true
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "DENY"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=()"
+    Strict-Transport-Security = "max-age=31536000; includeSubDomains; preload"
