@@ -985,10 +985,10 @@
         <div class="hairline-t pt-16">
           <div class="flex flex-wrap items-end justify-between gap-6 mb-10">
             <div>
-              <div class="font-mono text-[11px] uppercase tracking-[0.22em] text-terracotta mb-2">Supply Categories</div>
-              <h2 class="editorial-heading text-4xl sm:text-5xl text-ink">Product Enquiry Directory</h2>
+              <div class="font-mono text-[11px] uppercase tracking-[0.22em] text-terracotta mb-2">13 Enquiry-Ready Lines</div>
+              <h2 class="editorial-heading text-4xl sm:text-5xl text-ink">Browse the Shop Rack</h2>
               <p class="text-sm text-muted mt-2 max-w-2xl">
-                Current stock, exact registered product labels, pack sizes, and price validity are confirmed directly in writing upon enquiry.
+                Browse crop inputs, irrigation, equipment and post-harvest lines. Stock, current label details and prices are confirmed in a written quote. Online checkout and payment are not active.
               </p>
             </div>
             <div class="flex flex-wrap gap-2" id="product-filter-bar">
@@ -1000,6 +1000,10 @@
             </div>
           </div>
 
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-4 px-1">
+            <span id="product-count-label" class="font-mono text-[10px] uppercase tracking-wider text-muted">13 catalogue lines</span>
+            <span class="text-[11px] text-muted">No live-stock promise · No online payment · Written quote before purchase</span>
+          </div>
           <div id="product-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
         </div>
       </div>
@@ -1051,7 +1055,7 @@
           <div class="mt-10 pt-6 border-t border-alabaster/12 flex flex-col md:flex-row items-start md:items-center justify-between gap-4 text-xs">
             <p class="text-alabaster/70 max-w-3xl leading-relaxed">
               <strong class="text-champagne font-mono uppercase mr-1.5">Quality &amp; Status Notice:</strong>
-              Gaidam Academy is developing a documented quality system for its educational programmes. Courses marked <em>Waitlist Open</em> accept expressions of interest without payment until cohort dates, fees, and terms are confirmed.
+              Every listed course now has a course-specific outline. Guided hours are planning estimates; cohort dates, facilitators, delivery format, fees, materials and completion terms are confirmed in writing before enrolment. The waitlist collects interest only: it takes no payment and does not reserve a seat.
             </p>
             <div class="flex flex-wrap gap-2.5 shrink-0">
               <button onclick="openWaitlistModal('GROUP-COHORT', 'Custom Institutional / Group Cohort')" class="px-4 py-2.5 rounded-lg bg-champagne text-obsidian font-medium text-xs hover:bg-alabaster transition-colors cursor-pointer">
@@ -1102,8 +1106,8 @@
               </div>
               <select id="course-status-filter" onchange="renderCatalogue()" class="px-3.5 py-2.5 rounded-lg bg-porcelain hairline-all text-xs font-mono uppercase tracking-wider text-ink cursor-pointer" aria-label="Filter by status">
                 <option value="all">All Statuses (61)</option>
-                <option value="priority">Priority Build (7)</option>
-                <option value="waitlist">Waitlist / Dev (54)</option>
+                <option value="priority">Priority Guides (7)</option>
+                <option value="waitlist">Other Course Guides (54)</option>
               </select>
             </div>
           </div>
@@ -1489,8 +1493,7 @@
           </div>
 
           <div class="lg:col-span-7">
-            <form name="gaidam-partner-intake" method="POST" data-netlify="true" onsubmit="handleFormSubmit(event, 'partner')" class="rounded-2xl bg-porcelain hairline-all p-7 sm:p-10 space-y-5">
-              <input type="hidden" name="form-name" value="gaidam-partner-intake" />
+            <form name="gaidam-partner-intake" onsubmit="handleFormSubmit(event, 'partner')" class="rounded-2xl bg-porcelain hairline-all p-7 sm:p-10 space-y-5">
               <div class="hairline-b pb-4">
                 <div class="font-mono text-[10px] uppercase tracking-[0.2em] text-terracotta">Structured Proposal Intake</div>
                 <h2 class="font-serif text-3xl text-ink mt-1">Propose a Partnership</h2>
@@ -1543,11 +1546,11 @@
 
               <label class="flex items-start gap-3 text-xs text-muted cursor-pointer">
                 <input type="checkbox" required class="mt-0.5 rounded border-ink/30" />
-                <span>I agree that Gaidam Agro Allied may use these details to review and respond to this partnership enquiry in accordance with the <button type="button" onclick="openModal('modal-privacy')" class="underline text-ink">Privacy Notice</button>.</span>
+                <span>I consent to continue to WhatsApp with this proposal in a prefilled draft. WhatsApp receives the draft; Gaidam receives it only if I press Send. See the <button type="button" onclick="openModal('modal-privacy')" class="underline text-ink">Privacy Notice</button>.</span>
               </label>
 
               <button type="submit" class="w-full py-3.5 px-6 rounded-lg bg-obsidian text-alabaster hover:bg-emeraldDeep text-xs font-medium uppercase tracking-[0.12em] transition-colors cursor-pointer">
-                Submit Partnership Proposal →
+                Review Proposal in WhatsApp →
               </button>
             </form>
           </div>
@@ -1605,8 +1608,7 @@
           </div>
 
           <div class="lg:col-span-7">
-            <form id="main-contact-form" name="gaidam-contact-enquiry" method="POST" data-netlify="true" onsubmit="handleFormSubmit(event, 'contact')" class="rounded-2xl bg-porcelain hairline-all p-7 sm:p-10 space-y-5">
-              <input type="hidden" name="form-name" value="gaidam-contact-enquiry" />
+            <form id="main-contact-form" name="gaidam-contact-enquiry" onsubmit="handleFormSubmit(event, 'contact')" class="rounded-2xl bg-porcelain hairline-all p-7 sm:p-10 space-y-5">
               <div class="hairline-b pb-4">
                 <div class="font-mono text-[10px] uppercase tracking-[0.2em] text-terracotta">Direct Enquiry</div>
                 <h2 class="font-serif text-3xl text-ink mt-1">Send an Enquiry</h2>
@@ -1668,11 +1670,11 @@
 
               <label class="flex items-start gap-3 text-xs text-muted cursor-pointer">
                 <input id="c-consent" type="checkbox" required class="mt-0.5 rounded border-ink/30" />
-                <span>I agree that Gaidam Agro Allied may use my details to respond to this enquiry. See the <button type="button" onclick="openModal('modal-privacy')" class="underline text-ink">Privacy Notice</button>.</span>
+                <span>I consent to continue to WhatsApp with these enquiry details in a prefilled draft. WhatsApp receives the draft; Gaidam receives it only if I press Send. See the <button type="button" onclick="openModal('modal-privacy')" class="underline text-ink">Privacy Notice</button>.</span>
               </label>
 
               <button type="submit" class="w-full py-3.5 px-6 rounded-lg bg-obsidian text-alabaster hover:bg-emeraldDeep text-xs font-medium uppercase tracking-[0.12em] transition-colors cursor-pointer">
-                Send Enquiry →
+                Review Enquiry in WhatsApp →
               </button>
             </form>
           </div>
@@ -1749,8 +1751,7 @@
       <h2 class="font-serif text-3xl text-ink mb-1">Register Course Interest</h2>
       <p id="wl-course-label" class="font-mono text-xs text-emeraldDeep mb-5 pb-4 hairline-b"></p>
 
-      <form name="gaidam-academy-waitlist" method="POST" data-netlify="true" onsubmit="handleFormSubmit(event, 'waitlist')" class="space-y-4">
-        <input type="hidden" name="form-name" value="gaidam-academy-waitlist" />
+      <form name="gaidam-academy-waitlist" onsubmit="handleFormSubmit(event, 'waitlist')" class="space-y-4">
         <input type="hidden" id="wl-course-code" name="course_code" />
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
           <div>
@@ -1793,21 +1794,21 @@
           </div>
         </div>
         <div>
-          <label class="block font-mono text-[10px] uppercase text-muted mb-1">Accessibility or Language Notes (Optional)</label>
-          <input type="text" name="accessibility_needs" class="w-full px-3.5 py-2.5 rounded-lg bg-alabaster hairline-all text-sm" placeholder="e.g. Print worksheets, Hausa support..." />
+            <label class="block font-mono text-[10px] uppercase text-muted mb-1">Preferred Language or Study Format (Optional)</label>
+          <input type="text" name="format_language" class="w-full px-3.5 py-2.5 rounded-lg bg-alabaster hairline-all text-sm" placeholder="e.g. Hausa, printed notes, low-bandwidth..." />
         </div>
         <div class="space-y-2.5 pt-2 text-xs text-muted">
           <label class="flex items-start gap-2.5 cursor-pointer">
             <input type="checkbox" required class="mt-0.5 rounded border-ink/30" />
-            <span><strong class="text-ink">Waitlist Consent (Required):</strong> Notify me when cohort dates, verified fees, and enrolment terms open. No payment is requested today.</span>
+            <span><strong class="text-ink">Waitlist Consent (Required):</strong> I consent to open WhatsApp with these course-interest details. WhatsApp receives the draft; Gaidam receives it only if I press Send. This is not a paid enrolment or seat reservation.</span>
           </label>
           <label class="flex items-start gap-2.5 cursor-pointer">
             <input type="checkbox" name="marketing_opt_in" class="mt-0.5 rounded border-ink/30" />
-            <span><strong class="text-ink">Optional Updates:</strong> Send occasional Gaidam Agro Allied &amp; Academy announcements.</span>
+            <span><strong class="text-ink">Optional Updates:</strong> I would also like to hear about future Gaidam Agro Allied and Academy programmes.</span>
           </label>
         </div>
         <button type="submit" class="w-full py-3.5 rounded-lg bg-obsidian text-alabaster hover:bg-emeraldDeep text-xs font-medium uppercase tracking-wider transition-colors cursor-pointer">
-          Join Course Waitlist →
+          Review Course Interest in WhatsApp →
         </button>
       </form>
     </div>
@@ -1839,9 +1840,9 @@
       <div class="font-mono text-[10px] uppercase tracking-[0.2em] text-terracotta mb-2">Legal Governance</div>
       <h2 class="font-serif text-4xl text-ink mb-4">Privacy Notice</h2>
       <div class="space-y-4 text-sm text-ink/80 leading-relaxed">
-        <p>We collect the information you submit through our enquiry, partnership, and Academy waitlist forms solely to respond to your request and maintain appropriate business records. We do not sell enquiry details.</p>
-        <p>Access is restricted to authorized personnel who need it to handle your request or operate the website. Waitlist update consent is collected separately from general announcements.</p>
-        <p>Contact <strong>info@gaidamagro.com</strong> to request access, correction, or deletion of submitted contact records where applicable.</p>
+        <p>Submitting an enquiry form opens WhatsApp with the details you entered in a prefilled message. WhatsApp receives that draft when the link opens; Gaidam Agro Allied receives it only if you choose to press Send. Review the draft before sending.</p>
+        <p>This website does not store or submit these form entries to Netlify. If you send the message, WhatsApp and the Gaidam Agro Allied account process it under their own applicable terms. The optional Academy updates choice is included only when selected.</p>
+        <p>Share only the information needed for your enquiry. For questions about a message you sent to Gaidam Agro Allied, contact <strong>+234 803 888 8101</strong>.</p>
       </div>
     </div>
   </div>
@@ -1879,6 +1880,7 @@
   <!-- ====================================================================== -->
   <!-- COMPLETE APPLICATION DATA & INTERACTIVE ENGINE                         -->
   <!-- ====================================================================== -->
+  <script src="/assets/js/academy-content.js"></script>
   <script>
     const SCHOOLS = {
       A: 'School A — Modern Agriculture & Smart Farming',
@@ -2152,8 +2154,36 @@
       { code: 'BOOT-ZEN-01', school: 'BOOT', level: 'Practitioner', status: 'priority', title: '2-Day Zenith Modern Agriculture & Smart Irrigation Bootcamp' }
     ];
 
+    const SCHOOL_AUDIENCES = {
+      A: 'Farmers, farm managers, extension staff, agricultural students, and field practitioners',
+      B: 'Irrigation technicians, engineers, installers, farm managers, and technical learners',
+      C: 'Agro-dealers, distributors, field agents, crop-protection staff, and extension practitioners',
+      D: 'Agribusiness founders, procurement teams, cooperative leaders, traders, and operators',
+      E: 'Equipment operators, mechanics, digital-agriculture learners, and service businesses',
+      F: 'Programme leaders, institutional teams, cooperative executives, NGOs, and public agencies',
+      BOOT: 'Farmers, young entrepreneurs, irrigation technicians, and agricultural practitioners'
+    };
+    const SCHOOL_SAFETY = {
+      A: 'Examples are teaching cases. Crop, weather, market and input decisions require local evidence; no yield or universal application rate is promised.',
+      B: 'Field and electrical work requires instructor or qualified-technician supervision. Final equipment choices need measured site data and manufacturer review.',
+      C: 'Current registered product labels govern all product use. The Academy does not provide off-label rates, unverified tank mixes or substitute diagnosis.',
+      D: 'Trade, customs, tax, finance and legal requirements can change. Verify current rules with the relevant authority or qualified professional before acting.',
+      E: 'Use the exact equipment manual and required permissions. Practical operation, repairs and any drone flight require appropriate supervision and authorization.',
+      F: 'Institutional casework must protect participant consent, privacy, safeguarding, fair process and accountable records.',
+      BOOT: 'Practical stations are supervised. Site measurements, safe access, equipment checks and venue arrangements must be confirmed before the cohort.'
+    };
+    const LEVEL_PREREQUISITES = {
+      Foundational: 'No formal prerequisite; basic reading and arithmetic are useful.',
+      Practitioner: 'Basic familiarity with farming, equipment or the relevant work area is recommended.',
+      Professional: 'Prior operational experience and basic measurement or recordkeeping skills are recommended.',
+      Specialist: 'Relevant practitioner experience and comfort with applied records or calculations are recommended.',
+      Advanced: 'Relevant technical experience and the stated foundational course or equivalent practice are recommended.',
+      Executive: 'Programme, enterprise or institutional experience is recommended.'
+    };
+
     const COURSES = RAW_COURSES.map((c) => {
       const spec = PRIORITY_SPECS[c.code];
+      const guide = window.GAA_COURSE_GUIDES?.[c.code];
       const defaultHours = {
         Foundational: '16–20 guided hours',
         Practitioner: '20–24 guided hours',
@@ -2165,23 +2195,24 @@
       return {
         ...c,
         schoolName: SCHOOLS[c.school],
-        statusLabel: c.status === 'priority' ? 'Priority Build · Waitlist Open' : 'Waitlist Open · In Development',
+        statusLabel: c.status === 'priority' ? 'Priority Guide Ready · Cohort to Be Confirmed' : 'Course Guide Ready · Cohort to Be Confirmed',
         duration: spec ? spec.duration : defaultHours[c.level] || 'Confirmed at release',
-        audience: spec ? spec.audience : 'Agricultural practitioners, businesses, technicians, and institutional teams',
-        prerequisite: spec ? spec.prerequisite : 'Confirmed prior to cohort opening; foundational familiarity recommended for 300–500 level courses.',
+        audience: spec ? spec.audience : SCHOOL_AUDIENCES[c.school],
+        prerequisite: spec ? spec.prerequisite : LEVEL_PREREQUISITES[c.level] || 'Confirmed before cohort opening.',
         summary: spec
           ? spec.summary
-          : `Structured applied curriculum within ${SCHOOLS[c.school]}. Focuses on practical field competence, verifiable calculations or documentation workflows, responsible regulatory boundaries, and observable outcomes.`,
+          : guide?.summary || `Applied learning in ${SCHOOLS[c.school]} with a course-specific case, practical output and review.`,
         outcomes: spec ? spec.outcomes : [
-          `Apply core operational principles of ${c.title} within realistic Nigerian and regional contexts.`,
-          'Distinguish verified technical, regulatory, or label standards from unsubstantiated field assumptions.',
-          'Complete a structured applied exercise or checklist reviewed against published assessment criteria.'
+          `Explain the key concepts, evidence and decision boundaries for ${c.title}.`,
+          'Apply the course method to a realistic case and record the assumptions, evidence and trade-offs.',
+          `Prepare and present ${guide?.deliverable || 'a structured applied exercise'} with supporting records, risks and next steps.`
         ],
-        modules: spec ? spec.modules : null,
+        modules: spec ? spec.modules : guide?.modules || null,
         timetable: spec && spec.timetable ? spec.timetable : null,
-        assessment: spec ? spec.assessment : 'Structured knowledge check plus an applied practical or case exercise.',
-        assets: spec ? spec.assets : ['Structured Learner Guide (PDF)', 'Applied Field Worksheet', 'Assessment Rubric'],
-        safety: spec ? spec.safety : 'All technical recommendations, product labels, and field practical safety protocols undergo qualified review prior to launch.',
+        assessment: spec ? spec.assessment : guide?.assessment || 'Knowledge check and applied case exercise reviewed against published criteria.',
+        assets: spec ? spec.assets : guide?.assets || [],
+        safety: spec ? spec.safety : SCHOOL_SAFETY[c.school],
+        deliverable: guide?.deliverable || 'a supervised applied capstone',
         fee: 'Fee announced upon cohort confirmation',
         credential: 'Certificate of Completion issued by Gaidam Academy upon verified completion.'
       };
@@ -2205,14 +2236,7 @@
       { audience: 'International Learners Focused on African Agriculture', startCode: 'SCH-A-101', optionalCodes: ['SCH-A-103', 'SCH-D-306'], skillPhrase: 'learn through reviewed West African and Sahelian cases without over-generalizing regional practices', framing: 'Study reviewed Sahelian and West African agricultural systems with respect for regional specificity.' }
     ];
 
-    const PRODUCTS = [
-      { sku: 'GAA-INP-001', category: 'inputs', categoryLabel: 'Crop Inputs', name: 'Certified Field Crop Seeds (Regional Varieties)', pack: 'Pack sizes confirmed per season & lot', status: 'Check Availability', compliance: 'Supplied from verified seed houses with intact lot labels and germination dates.', storage: 'Store in cool, dry, rodent-proof warehouse away from agrochemicals.' },
-      { sku: 'GAA-INP-002', category: 'inputs', categoryLabel: 'Crop Inputs', name: 'Crop-Protection & Growth Regulator Supplies', pack: 'Original sealed manufacturer packs only', status: 'Verify Registration', compliance: 'Use strictly per current NAFDAC-registered label, REI/PHI rules, and mandatory PPE.', storage: 'Segregated locked bay with spill containment and safety signage.' },
-      { sku: 'GAA-IRR-003', category: 'irrigation', categoryLabel: 'Irrigation', name: 'Drip Irrigation Laterals, Emitters & Filtration Kits', pack: 'Configured per surveyed field layout', status: 'Technical Quote', compliance: 'Sizing requires confirmed farm dimensions, water source yield, and crop spacing.', storage: 'Protect PE tubing from direct prolonged UV exposure prior to installation.' },
-      { sku: 'GAA-IRR-004', category: 'irrigation', categoryLabel: 'Irrigation', name: 'Solar-Powered & Surface/Submersible Water Pumps', pack: 'Sized to Total Dynamic Head & flow', status: 'Site Assessment', compliance: 'Supplied with manufacturer datasheet and electrical/hydraulic safety documentation.', storage: 'Keep dry in original crating; confirm warranty terms before commissioning.' },
-      { sku: 'GAA-EQP-005', category: 'equipment', categoryLabel: 'Equipment', name: 'Knapsack & Motorized Application Sprayers + Spares', pack: 'Complete units, nozzles, seals & kits', status: 'Check Availability', compliance: 'Follow exact manufacturer manual for pressure limits and engine fuel ratios.', storage: 'Decontaminate thoroughly with clean water before dry indoor storage.' },
-      { sku: 'GAA-STG-006', category: 'storage', categoryLabel: 'Post-Harvest', name: 'Hermetic Grain Storage Bags & Moisture Meters', pack: '50kg / 100kg sacks & moisture meters', status: 'Check Availability', compliance: 'Supports chemical-free grain preservation when dried to safe moisture levels.', storage: 'Keep away from sharp surfaces, heat sources, and rodents.' }
-    ];
+    const PRODUCTS = window.GAA_PRODUCTS || [];
 
     const DEMO_CREDENTIALS = {
       'GAA-DEMO-2026-84K9': {
@@ -2322,6 +2346,8 @@
       const grid = document.getElementById('product-grid');
       if (!grid) return;
       const items = cat === 'all' ? PRODUCTS : PRODUCTS.filter((p) => p.category === cat);
+      const countLabel = document.getElementById('product-count-label');
+      if (countLabel) countLabel.textContent = `Showing ${items.length} of ${PRODUCTS.length} catalogue lines`;
       grid.innerHTML = items.map((p) => `
         <article class="rounded-2xl bg-porcelain hairline-all p-7 flex flex-col justify-between hover:border-ink/40 transition-colors">
           <div>
@@ -2330,6 +2356,7 @@
               <span class="px-2.5 py-1 rounded-md bg-linen text-emeraldDeep font-mono text-[10px]">${p.status}</span>
             </div>
             <h3 class="font-serif text-2xl text-ink leading-snug mb-3">${p.name}</h3>
+            <p class="text-xs text-muted leading-relaxed mb-4">${p.description}</p>
             <dl class="space-y-2 text-xs text-muted hairline-t pt-3">
               <div><dt class="inline font-mono text-ink uppercase">Pack: </dt><dd class="inline">${p.pack}</dd></div>
               <div><dt class="inline font-mono text-ink uppercase">Compliance: </dt><dd class="inline">${p.compliance}</dd></div>
@@ -2413,7 +2440,7 @@
               <div class="flex items-center justify-between gap-2 mb-3">
                 <span class="font-mono text-xs font-medium ${isPriority ? 'text-terracotta' : 'text-emeraldDeep'}">${c.code}</span>
                 <span class="px-2.5 py-0.5 rounded-md font-mono text-[10px] uppercase tracking-wider ${isPriority ? 'bg-obsidian text-champagne' : 'bg-linen text-muted'}">
-                  ${isPriority ? 'Priority Build' : 'Waitlist Open'}
+                  ${isPriority ? 'Priority Guide' : 'Waitlist Open'}
                 </span>
               </div>
               <div class="font-mono text-[10px] uppercase tracking-wider text-muted mb-1.5">${c.schoolName}</div>
@@ -2487,10 +2514,11 @@
                 <p class="text-xs sm:text-sm text-ink/80 leading-relaxed">${c.assessment}</p>
               </div>
               <div>
-                <h4 class="font-mono text-[10px] uppercase tracking-[0.2em] text-terracotta mb-2">Participant Assets</h4>
+                <h4 class="font-mono text-[10px] uppercase tracking-[0.2em] text-terracotta mb-2">Cohort Materials</h4>
                 <div class="flex flex-wrap gap-1.5">
                   ${c.assets.map((a) => `<span class="px-2.5 py-1 rounded-md bg-alabaster hairline-all font-mono text-[10px] text-ink/80">${a}</span>`).join('')}
                 </div>
+                <p class="text-[11px] text-muted mt-2">Course materials are issued or confirmed with the facilitator and delivery details before a cohort opens.</p>
               </div>
             </div>
           </div>
@@ -2769,7 +2797,7 @@
       }
     }
 
-    async function handleFormSubmit(event, formType) {
+    function handleFormSubmit(event, formType) {
       event.preventDefault();
       const form = event.target;
       if (formType === 'contact') {
@@ -2780,28 +2808,31 @@
           return;
         }
       }
-
-      const body = new URLSearchParams(new FormData(form)).toString();
-      try {
-        if (window.location.protocol.startsWith('http') && !window.location.hostname.includes('localhost')) {
-          await fetch('/', {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-            body
-          });
-        }
-        form.reset();
-        if (formType === 'waitlist') {
-          closeModal('modal-waitlist');
-          showToast('Waitlist Registered', 'Your interest has been recorded. We will notify you before cohorts open.');
-        } else if (formType === 'partner') {
-          showToast('Proposal Received', 'Thank you. Your partnership proposal has been received for review.');
-        } else {
-          showToast('Enquiry Received', 'Thank you. Our team will review your enquiry and contact you shortly.');
-        }
-      } catch (err) {
-        showToast('Submission Error', 'Please try again or call +234 803 888 8101.', 'error');
+      const fieldLabels = {
+        org_name: 'Organization', contact_person: 'Contact person', email: 'Email', phone: 'Phone',
+        category: 'Partner category', location_timeframe: 'Location and timeframe',
+        proposal_scope: 'Proposal scope', name: 'Name', organization: 'Organization',
+        enquiry_type: 'Enquiry type', location: 'Location', preferred_reply: 'Preferred reply',
+        message: 'Message', course_code: 'Course code', learner_name: 'Learner name',
+        preferred_format: 'Preferred format', experience_level: 'Experience level',
+        format_language: 'Language or study format', marketing_opt_in: 'Optional future programme updates'
+      };
+      const details = Array.from(new FormData(form).entries())
+        .filter(([key, value]) => key !== 'form-name' && String(value).trim() && key !== 'marketing_opt_in')
+        .map(([key, value]) => {
+          const field = form.elements.namedItem(key);
+          const readableValue = field?.tagName === 'SELECT'
+            ? field.options[field.selectedIndex]?.textContent || value
+            : String(value).trim();
+          return `${fieldLabels[key] || key.replaceAll('_', ' ')}: ${readableValue}`;
+        });
+      if (formType === 'waitlist' && form.elements.namedItem('marketing_opt_in')?.checked) {
+        details.push(`${fieldLabels.marketing_opt_in}: Yes`);
       }
+      const enquiryType = formType === 'partner' ? 'Partnership proposal' : formType === 'waitlist' ? 'Gaidam Academy course interest' : 'Gaidam Agro Allied enquiry';
+      const message = [`Hello Gaidam Agro Allied, I would like to discuss a ${enquiryType}.`, '', ...details].join('\n');
+      const whatsappUrl = `https://wa.me/2348038888101?text=${encodeURIComponent(message)}`;
+      window.location.assign(whatsappUrl);
     }
 
     window.addEventListener('DOMContentLoaded', () => {
